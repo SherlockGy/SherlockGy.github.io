@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "albums": [
     {
+      "id": "nano-banana-3-20261211",
+      "title": "Nano Banana 3 发布速览",
+      "date": "2026-12-11",
+      "description": "一张手绘白板图，速览 Nano Banana 3 的图像生成与编辑能力。",
+      "tags": [],
+      "images": [
+        {
+          "src": "./images/2026/12/nano-banana-3-20261211/001.jpg",
+          "alt": "Nano Banana 3 发布速览手绘白板图",
+          "width": 1536,
+          "height": 864
+        }
+      ]
+    },
+    {
       "id": "mtp-explained-20261102",
       "title": "MTP：让 AI 少等几轮",
       "date": "2026-11-02",
