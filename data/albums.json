@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "albums": [
     {
+      "id": "ai-next-20261217",
+      "title": "AI 的下一步：智能边界与人的判断",
+      "seriesId": "series-cb093e65-6fcc-45f3-842d-f698b50ff576",
+      "description": "一张逻辑拓扑图：从 AI 对实现过程的分担出发，梳理能力边界、有效需求、验收品味与人的判断。",
+      "tags": [
+        "AI",
+        "逻辑拓扑"
+      ],
+      "images": [
+        {
+          "src": "./images/series/ai-next-20261217/001.png",
+          "alt": "AI 的下一步：智能边界与人的判断 · 逻辑拓扑图",
+          "width": 2048,
+          "height": 550
+        }
+      ]
+    },
+    {
       "id": "nano-banana-3-20261211",
       "title": "Nano Banana 3 发布速览",
       "date": "2026-12-11",
